@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>风泥影视网_风泥影视野生纪录片_风泥影视创作者社区</title>
+<meta name="description" content="风泥影视网官方网站，专注野生自然纪录片与慢生活影像的原创视频品牌，为创作者与企业提供高品质内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23203a32'/%3E%3Cpath d='M14 40c8-14 16-20 22-20s10 6 14 14' stroke='%23e8b84b' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='45' cy='24' r='5' fill='%23e8b84b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green-900:#17261f;
+  --green-800:#203a32;
+  --green-700:#2c5145;
+  --green-600:#3d6b5b;
+  --green-200:#cfe0d6;
+  --green-100:#e6efe8;
+  --earth:#8a6f4d;
+  --earth-light:#c8b295;
+  --cream:#f6f2e9;
+  --cream-2:#efe9db;
+  --amber:#e8b84b;
+  --ink:#1d241f;
+  --muted:#5b6b60;
+  --line:rgba(32,58,50,.14);
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,38,31,.08);
+  --offset:104px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+section{scroll-margin-top:var(--offset)}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.h2-title{font-size:clamp(1.4rem,2.6vw,1.9rem);letter-spacing:.5px;color:var(--green-900);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.h2-title::before{content:"";width:26px;height:4px;border-radius:2px;background:var(--amber);transform:translateY(-6px)}
+.h2-sub{color:var(--muted);font-size:.92rem;margin-top:8px;max-width:760px}
+.section-head{margin-bottom:26px}
+.tag{display:inline-block;font-size:.72rem;padding:2px 9px;border-radius:999px;background:var(--green-100);color:var(--green-700);border:1px solid var(--line);white-space:nowrap}
+.tag.amber{background:#fbf1d8;color:#8a6a1c;border-color:#ead9a8}
+.tag.earth{background:#efe3d3;color:#6b5233;border-color:#ddc8ad}
+
+/* ---------- 公告 + 页头 ---------- */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,var(--green-900),var(--green-700));
+  color:#eaf2ec;font-size:.82rem;letter-spacing:.2px;
+  display:flex;align-items:center;gap:10px;padding:8px 0;
+}
+.notice .wrap{display:flex;align-items:center;gap:10px;overflow:hidden}
+.notice-badge{background:var(--amber);color:#3a2c0a;font-weight:700;border-radius:5px;padding:1px 8px;font-size:.72rem;flex:none}
+.notice-text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.notice a{color:var(--amber);flex:none;font-weight:600}
+.notice a:hover{text-decoration:underline}
+
+.site-header{background:rgba(246,242,233,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:20px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:38px;height:38px;border-radius:11px;background:var(--green-800);display:grid;place-items:center;flex:none}
+.brand-name{font-size:1.18rem;font-weight:800;letter-spacing:1px;color:var(--green-900);line-height:1.2}
+.brand-tag{font-size:.66rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+.nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+.nav a{padding:8px 11px;border-radius:9px;font-size:.9rem;color:var(--green-800);transition:.2s}
+.nav a:hover{background:var(--green-100);color:var(--green-900)}
+.search-box{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 6px 5px 14px;min-width:216px}
+.search-box input{border:none;outline:none;background:none;width:100%;font-size:.85rem;color:var(--ink)}
+.search-box button{background:var(--green-800);color:#fff;border-radius:999px;padding:5px 14px;font-size:.8rem;flex:none}
+.search-box button:hover{background:var(--green-900)}
+.search-hint{font-size:.78rem;color:var(--green-600);padding:0 4px;display:none}
+.nav-toggle{display:none;font-size:1.3rem;padding:6px 10px;border:1px solid var(--line);border-radius:9px;background:#fff}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:12px 4px;border-bottom:1px dashed var(--line);font-size:.92rem}
+.mobile-nav .search-box{margin:12px 0;min-width:0}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--green-900) 0%,#243f35 55%,#31564a 100%);color:#f2f6f1}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(232,184,75,.18),transparent 65%);pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:6fr 4fr;gap:44px;align-items:center;padding:56px 0 62px;position:relative;z-index:1}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:2px;color:var(--amber);border:1px solid rgba(232,184,75,.4);padding:4px 12px;border-radius:999px;margin-bottom:18px}
+h1.hero-title{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.22;letter-spacing:1px;font-weight:800;margin-bottom:16px}
+.hero-title em{font-style:normal;color:var(--amber)}
+.hero-lead{color:#cfdcd4;font-size:1rem;max-width:52ch;margin-bottom:20px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;font-size:.9rem;font-weight:600;transition:.22s;border:1px solid transparent}
+.btn-primary{background:var(--amber);color:#33260a}
+.btn-primary:hover{background:#f3ca72;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#eaf2ec}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:520px}
+.hero-stat{border-left:2px solid rgba(232,184,75,.6);padding-left:12px}
+.hero-stat b{display:block;font-size:1.5rem;color:var(--amber);font-variant-numeric:tabular-nums;line-height:1.2}
+.hero-stat span{font-size:.78rem;color:#b9cbc1}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14)}
+.hero-visual .frame img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover}
+.hero-float{position:absolute;left:-18px;bottom:-20px;background:#f7f3ea;color:var(--green-900);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);font-size:.8rem;max-width:230px;line-height:1.5}
+.hero-float b{display:block;font-size:.95rem;color:var(--green-800)}
+.hero-float .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3d9b6b;margin-right:6px;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+
+/* ---------- 通用卡片 ---------- */
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(23,38,31,.13)}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.section-pad{padding:58px 0}
+.section-pad.alt{background:var(--cream-2)}
+.section-pad.deep{background:var(--green-100)}
+
+/* 视频条目 */
+.video-item{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;padding:18px;align-items:start}
+.video-item .thumb{border-radius:12px;overflow:hidden;position:relative;aspect-ratio:16/9;background:var(--green-100)}
+.video-item .thumb img{width:100%;height:100%;object-fit:cover}
+.play-pill{position:absolute;left:8px;bottom:8px;background:rgba(23,38,31,.82);color:#fff;font-size:.68rem;border-radius:999px;padding:2px 9px;display:flex;align-items:center;gap:5px}
+.play-pill::before{content:"";border-left:7px solid var(--amber);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.v-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px;font-size:.78rem;color:var(--muted)}
+.v-title{font-size:1.03rem;font-weight:700;color:var(--green-900);margin-bottom:6px;line-height:1.45}
+.v-desc{font-size:.86rem;color:var(--muted);margin-bottom:10px}
+.v-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip-btn{font-size:.76rem;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:#fbfaf6;color:var(--green-800);transition:.18s;display:inline-flex;align-items:center;gap:5px}
+.chip-btn:hover{background:var(--green-100)}
+.chip-btn.on{background:var(--green-800);color:#fff;border-color:var(--green-800)}
+.chip-btn.heart.on{background:#fbe9ea;color:#b23a45;border-color:#f0c4c8}
+
+/* 文字列表 */
+.v-list{display:grid;gap:2px}
+.v-row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px;border-radius:12px;transition:.18s}
+.v-row:hover{background:#fbf9f3}
+.v-row .num{font-weight:800;color:var(--earth-light);font-size:1.05rem;font-variant-numeric:tabular-nums}
+.v-row h4{font-size:.95rem;font-weight:650;color:var(--green-900);line-height:1.5}
+.v-row p{font-size:.8rem;color:var(--muted);margin-top:2px}
+.v-row .stat{font-size:.76rem;color:var(--muted);white-space:nowrap;text-align:right}
+
+/* 作者 */
+.author-card{padding:20px;display:flex;gap:14px;align-items:flex-start}
+.avatar{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.05rem;flex:none;letter-spacing:1px}
+.author-card h3{font-size:1rem;color:var(--green-900);margin-bottom:2px}
+.author-field{font-size:.76rem;color:var(--earth);margin-bottom:6px}
+.author-bio{font-size:.82rem;color:var(--muted)}
+.author-nums{display:flex;gap:14px;font-size:.75rem;color:var(--muted);margin-top:8px}
+.author-nums b{color:var(--green-800)}
+.link-more{color:var(--green-600);font-size:.8rem;font-weight:600;border-bottom:1px dashed var(--green-600);cursor:pointer}
+
+/* 专题 */
+.topic-card{padding:22px;display:flex;flex-direction:column;gap:10px}
+.topic-card h3{font-size:1.08rem;color:var(--green-900)}
+.topic-card .topic-desc{font-size:.85rem;color:var(--muted)}
+.topic-lines{list-style:none;display:grid;gap:6px;margin-top:auto}
+.topic-lines li{font-size:.83rem;color:var(--green-800);padding-left:16px;position:relative}
+.topic-lines li::before{content:"›";position:absolute;left:0;color:var(--amber);font-weight:800}
+.topic-card.feature{background:linear-gradient(150deg,var(--green-800),var(--green-700));color:#eef4ef;border:none}
+.topic-card.feature h3{color:#fff}
+.topic-card.feature .topic-desc{color:#c6d8cd}
+.topic-card.feature .topic-lines li{color:#e6efe8}
+
+/* 评价 */
+.quote-card{padding:18px 20px;position:relative}
+.quote-card::before{content:"“";position:absolute;top:2px;right:16px;font-size:3rem;color:var(--green-200);line-height:1}
+.quote-card p{font-size:.88rem;color:#33443a;margin-bottom:10px}
+.quote-meta{display:flex;align-items:center;gap:8px;font-size:.76rem;color:var(--muted)}
+.stars{color:var(--amber);letter-spacing:1px;font-size:.8rem}
+
+/* 解析 */
+.parse-wrap{display:grid;grid-template-columns:6fr 4fr;gap:40px;align-items:start}
+.parse-body h3{font-size:1.05rem;color:var(--green-900);margin:22px 0 8px;padding-left:12px;border-left:3px solid var(--amber)}
+.parse-body h3:first-child{margin-top:0}
+.parse-body p{font-size:.92rem;color:#3a4a40;margin-bottom:10px}
+.parse-side{position:sticky;top:calc(var(--offset) + 14px);display:grid;gap:16px}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.side-box h4{font-size:.9rem;color:var(--green-900);margin-bottom:10px}
+.side-box .kv{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);padding:7px 0;border-bottom:1px dashed var(--line)}
+.side-box .kv:last-child{border-bottom:none}
+.side-box .kv b{color:var(--green-800);font-variant-numeric:tabular-nums}
+.progress{height:7px;border-radius:4px;background:var(--green-100);overflow:hidden;margin-top:6px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--green-600),var(--amber));border-radius:4px}
+
+/* FAQ */
+details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-bottom:10px;transition:.2s}
+details.faq[open]{border-color:var(--green-600);box-shadow:var(--shadow)}
+details.faq summary{cursor:pointer;list-style:none;padding:15px 0;font-size:.92rem;font-weight:650;color:var(--green-900);display:flex;justify-content:space-between;gap:12px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--green-600);font-weight:700;font-size:1.1rem;transition:.2s}
+details.faq[open] summary::after{content:"−"}
+details.faq .faq-body{font-size:.86rem;color:var(--muted);padding-bottom:16px}
+
+/* 动态 */
+.timeline{position:relative;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--green-200),var(--amber))}
+.tl-item{position:relative;padding-bottom:20px}
+.tl-item::before{content:"";position:absolute;left:-22px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--green-600)}
+.tl-item:first-child::before{border-color:var(--amber)}
+.tl-date{font-size:.74rem;color:var(--earth);letter-spacing:1px}
+.tl-item h4{font-size:.93rem;color:var(--green-900);margin:2px 0 4px}
+.tl-item p{font-size:.84rem;color:var(--muted)}
+
+/* 合作墙 */
+.partner-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{border:1px dashed var(--line);border-radius:12px;padding:16px 12px;text-align:center;font-size:.88rem;font-weight:650;color:var(--green-800);background:#fbfaf5;transition:.2s}
+.partner:hover{border-color:var(--green-600);color:var(--green-900);background:#fff}
+.partner small{display:block;font-weight:400;font-size:.72rem;color:var(--muted);margin-top:2px}
+
+/* 榜单 */
+.rank-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.rank-tabs button{padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.84rem;color:var(--green-800)}
+.rank-tabs button.on{background:var(--green-800);color:#fff;border-color:var(--green-800)}
+.rank-panel{display:none;gap:10px}
+.rank-panel.on{display:grid}
+.rank-row{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.rank-row .rn{font-weight:800;color:var(--earth-light);font-size:1.05rem}
+.rank-row:nth-child(1) .rn,.rank-row:nth-child(2) .rn,.rank-row:nth-child(3) .rn{color:var(--amber)}
+.rank-row h4{font-size:.92rem;color:var(--green-900)}
+.rank-row p{font-size:.78rem;color:var(--muted)}
+.rank-row .heat{font-size:.78rem;color:var(--green-600);font-weight:650;white-space:nowrap}
+
+/* 页脚 */
+.site-footer{background:var(--green-900);color:#b9cbc1;padding:52px 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:34px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#eaf2ec;font-size:.9rem;margin-bottom:12px;letter-spacing:1px}
+.site-footer p,.site-footer li{font-size:.82rem;line-height:1.9}
+.site-footer ul{list-style:none}
+.site-footer a:hover{color:var(--amber)}
+.footer-brand .brand-name{color:#fff}
+.footer-brand p{margin-top:10px;max-width:34ch}
+.footer-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.76rem;color:#8fa79b;padding-top:18px}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,24px);background:var(--green-900);color:#fff;padding:11px 22px;border-radius:999px;font-size:.84rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{position:fixed;inset:0;background:rgba(23,38,31,.55);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:150;padding:20px}
+.modal-mask.open{display:flex}
+.modal{background:#fdfbf6;border-radius:18px;max-width:520px;width:100%;padding:26px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal h3{font-size:1.1rem;color:var(--green-900);margin-bottom:10px}
+.modal p{font-size:.88rem;color:var(--muted);margin-bottom:8px}
+.modal .close{position:absolute;top:12px;right:14px;font-size:1.2rem;color:var(--muted)}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;font-size:.86rem;background:#fff;margin-top:6px;resize:vertical}
+.modal .btn{margin-top:14px}
+.modal label{display:block;font-size:.8rem;color:var(--green-800);margin-top:10px}
+
+/* backtop */
+#backTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;background:var(--green-800);color:#fff;display:grid;place-items:center;font-size:1.05rem;opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:0 10px 24px rgba(23,38,31,.3)}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--green-900);transform:translateY(-3px)}
+
+@media (max-width:980px){
+  .nav,.header-inner>.search-box{display:none}
+  .nav-toggle{display:block;margin-left:auto}
+  .hero-inner{grid-template-columns:1fr;gap:32px;padding:40px 0 52px}
+  .hero-visual .frame img{aspect-ratio:16/9}
+  .parse-wrap{grid-template-columns:1fr}
+  .parse-side{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partner-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .video-item{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .v-row{grid-template-columns:28px minmax(0,1fr)}
+  .v-row .stat{display:none}
+  .hero-float{position:static;margin-top:14px;max-width:none}
+  .rank-row{grid-template-columns:30px minmax(0,1fr)}
+  .rank-row .heat{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice">
+    <div class="wrap">
+      <span class="notice-badge">官方发布</span>
+      <span class="notice-text">《风泥·雪线以上》第三季新增 4 集高原野生动物纪实，12 月 5 日 20:00 高清上线，同步开启冬季创作挑战赛报名</span>
+      <a href="#updates">查看更新 ›</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="风泥影视网首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 16c3-6 6-9 8-9s4 2.6 6 6" stroke="#e8b84b" stroke-width="2.2" stroke-linecap="round"/><circle cx="17" cy="8" r="2.2" fill="#e8b84b"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">风泥影视网</span>
+          <span class="brand-tag">FENGNI FILM</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#featured">精选</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#parse">深度解析</a>
+        <a href="#reviews">口碑</a>
+        <a href="#updates">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索纪录片 / 创作者 / 专题" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="展开导航">☰</button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="wrap">
+        <form class="search-box" id="mobileSearchForm" role="search">
+          <input type="search" id="mobileSearchInput" placeholder="搜索纪录片 / 专题" aria-label="移动端站内搜索">
+          <button type="submit">搜索</button>
+        </form>
+        <a href="#featured">精选内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者矩阵</a>
+        <a href="#parse">关键词深度解析</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#updates">企业动态</a>
+        <a href="#faq">常见问题</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div id="top"></div>
+<div class="wrap" style="padding-top:10px">
+  <div class="search-hint" id="searchHint"></div>
+</div>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="hero-eyebrow">风泥影视网 · 官方网站</span>
+      <h1 class="hero-title" id="heroTitle">风泥影视网：在山野与人间之间，<em>记录值得反复观看的影像</em></h1>
+      <p class="hero-lead">作为深耕自然纪实与慢生活影像的原创视频品牌，风泥影视网为创作者与企业搭建高品质内容生态，用专业、真实、温暖的镜头语言，陪伴每一次观看与远行。</p>
+      <div class="hero-btns">
+        <button class="btn btn-primary" data-open="submit">投稿入口</button>
+        <a class="btn btn-ghost" href="#featured">观看精选作品</a>
+        <a class="btn btn-ghost" href="#topics">浏览专题企划</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b data-count="2140">2140</b><span>原创纪录片与短片</span></div>
+        <div class="hero-stat"><b data-count="186">186</b><span>签约与入驻创作者</span></div>
+        <div class="hero-stat"><b data-count="36">36</b><span>自然保护地合作拍摄点</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 440'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f4c96a'/%3E%3Cstop offset='.55' stop-color='%23e3895a'/%3E%3Cstop offset='1' stop-color='%237a5a68'/%3E%3C/linearGradient%3E%3ClinearGradient id='ridge' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%232a4438'/%3E%3Cstop offset='1' stop-color='%23172420'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='440' fill='url(%23sky)'/%3E%3Ccircle cx='470' cy='118' r='42' fill='%23ffe0a3' opacity='.9'/%3E%3Cpath d='M0 268 L96 196 L172 250 L262 168 L360 262 L448 206 L544 268 L640 224 L640 440 L0 440 Z' fill='url(%23ridge)'/%3E%3Cpath d='M0 322 L120 268 L214 312 L330 250 L430 320 L540 282 L640 328 L640 440 L0 440 Z' fill='%2313201b'/%3E%3Cpath d='M0 380 L150 336 L300 386 L470 344 L640 390 L640 440 L0 440 Z' fill='%230d1714'/%3E%3Cg fill='%23f6f2e9' opacity='.8'%3E%3Cpath d='M300 138 q8 -12 16 0 q-8 5 -16 0'/%3E%3Cpath d='M336 116 q7 -10 14 0 q-7 4 -14 0'/%3E%3C/g%3E%3Cg stroke='%23f6f2e9' stroke-width='3' fill='none' opacity='.7'%3E%3Cpath d='M120 356 l18 -26 l18 26'/%3E%3Cpath d='M500 360 l20 -30 l20 30'/%3E%3C/g%3E%3C/svg%3E" alt="风泥影视网品牌主视觉：雪山之上的金色暮光与层叠山脊剪影" width="640" height="440" loading="eager">
+      </div>
+      <div class="hero-float">
+        <span class="dot"></span>正在更新
+        <b>《风泥·雪线以上》第三季</b>
+        高原野生动物的四季迁徒，全部采用 4K 高清自然光拍摄。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 精选视频 -->
+<section class="section-pad" id="featured" aria-labelledby="featuredTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2-title" id="featuredTitle">精选内容 · 风泥影视网本周焦点</h2>
+      <p class="h2-sub">编辑部从近期上传的原创作品中挑出 2 部重点长片与 4 条高完成度短片，涵盖自然纪实、城市探索与手艺记录，全部正版高清，可在站内收藏与分享。</p>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:16px">
+      <article class="card video-item" style="grid-template-columns:1fr;padding:0;overflow:hidden" data-title="雪线以上 第三季 第一集 迁徙的起点">
+        <div class="thumb" style="aspect-ratio:16/9">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23dbe7ea'/%3E%3Cpath d='M0 240 L130 150 L230 226 L340 130 L470 230 L570 176 L640 226 L640 360 L0 360Z' fill='%235b7d80'/%3E%3Cpath d='M0 292 L160 238 L300 300 L450 250 L640 302 L640 360 L0 360Z' fill='%23314a4a'/%3E%3Cpath d='M0 330 L200 300 L400 336 L640 312 L640 360 L0 360Z' fill='%231e2f30'/%3E%3Cg fill='%23f7f8f4'%3E%3Cpath d='M420 210 q6 -9 12 0 q-6 4 -12 0'/%3E%3Cpath d='M452 188 q5 -8 10 0 q-5 3 -10 0'/%3E%3Cpath d='M390 176 q5 -8 10 0 q-5 3 -10 0'/%3E%3C/g%3E%3Cg stroke='%23e8b84b' stroke-width='4' fill='none'%3E%3Cpath d='M250 300 q40 -34 80 -20'/%3E%3C/g%3E%3Ccircle cx='330' cy='280' r='6' fill='%23e8b84b'/%3E%3C/svg%3E" alt="《雪线以上》第三季第一集画面：雪原上飞鸟越过山脊" width="640" height="360" loading="lazy">
+          <span class="play-pill">4K 高清</span>
+        </div>
+        <div style="padding:18px 20px 20px">
+          <div class="v-meta"><span class="tag amber">自然纪实</span><span>风泥纪录片工作室</span><span>32:18</span></div>
+          <h3 class="v-title">雪线以上 第三季 · 第一集：迁徙的起点</h3>
+          <p class="v-desc">开机第 41 天，摄制组在海拔 4600 米的垭口等到了第一批迁徙种群。这一集记录了三群岩羊穿越雪线的完整过程，也记录了摄影师在低温中更换电池的两小时。</p>
+          <div class="v-actions">
+            <button class="chip-btn like-btn"><span>♡</span><span class="like-num">1284</span></button>
+            <button class="chip-btn heart fav-btn">☆ 收藏</button>
+            <button class="chip-btn" data-copy="1">复制链接</button>
+            <button class="chip-btn" data-open="comment">评论 96</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card video-item" style="grid-template-columns:1fr;padding:0;overflow:hidden" data-title="巷子里的第七年 城市手艺记录">
+        <div class="thumb" style="aspect-ratio:16/9">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%238a6f4d'/%3E%3Crect x='0' y='0' width='640' height='360' fill='%23c8b295' opacity='.35'/%3E%3Crect x='52' y='70' width='236' height='290' fill='%23774f33'/%3E%3Crect x='74' y='96' width='92' height='104' fill='%23f0d9a8'/%3E%3Crect x='188' y='96' width='76' height='104' fill='%23e4bf83'/%3E%3Crect x='74' y='226' width='190' height='134' fill='%235c3b26'/%3E%3Crect x='352' y='40' width='238' height='320' fill='%233f5147'/%3E%3Crect x='372' y='72' width='198' height='150' fill='%23b9c9b6' opacity='.8'/%3E%3Cg stroke='%23332b21' stroke-width='5'%3E%3Cpath d='M392 250 h158'/%3E%3Cpath d='M400 250 v54'/%3E%3Cpath d='M540 250 v54'/%3E%3C/g%3E%3Ccircle cx='300' cy='186' r='24' fill='%23e8b84b'/%3E%3Cpath d='M300 162 v-18 M300 210 v18' stroke='%23332b21' stroke-width='4'/%3E%3C/svg%3E" alt="《巷子里的第七年》画面：老巷木门与手作工作台" width="640" height="360" loading="lazy">
+          <span class="play-pill">正版首发</span>
+        </div>
+        <div style="padding:18px 20px 20px">
+          <div class="v-meta"><span class="tag earth">城市探索</span><span>陈木记</span><span>21:05</span></div>
+          <h3 class="v-title">巷子里的第七年：一张竹椅的 38 道工序</h3>
+          <p class="v-desc">镜头跟随老手艺人完整记录一把竹椅的诞生，从选竹、破篾到最后的打磨上油。这也是风泥影视网「在地文化」系列第 27 部作品。</p>
+          <div class="v-actions">
+            <button class="chip-btn like-btn"><span>♡</span><span class="like-num">863</span></button>
+            <button class="chip-btn heart fav-btn">☆ 收藏</button>
+            <button class="chip-btn" data-copy="1">复制链接</button>
+            <button class="chip-btn" data-open="comment">评论 54</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="card" style="padding:8px 6px">
+      <div class="v-list">
+        <div class="v-row">
+          <span class="num">03</span>
+          <div>
+            <h4>雨季之后：南方稻田里的 12 种昆虫</h4>
+            <p>微距镜头下的生态切片 · 标签：知识科普 / 治愈影像</p>
+          </div>
+          <div class="stat">8.2 万播放 · 收藏 1.1k</div>
+        </div>
+        <div class="v-row">
+          <span class="num">04</span>
+          <div>
+            <h4>夜行列车上看完的一场雪</h4>
+            <p>旅行见闻 · 手持长镜头记录 18 小时车窗外景</p>
+          </div>
+          <div class="stat">6.7 万播放 · 收藏 940</div>
+        </div>
+        <div class="v-row">
+          <span class="num">05</span>
+          <div>
+            <h4>厨房里的二十四节气 · 立冬篇</h4>
+            <p>美食烹饪 · 老灶台与三样时令食材的缓慢对谈</p>
+          </div>
+          <div class="stat">5.9 万播放 · 收藏 780</div>
+        </div>
+        <div class="v-row">
+          <span class="num">06</span>
+          <div>
+            <h4>把一间旧屋改成工作室：从拆到住满 180 天</h4>
+            <p>家居收纳 / 品牌故事 · 完整改造过程与预算清单</p>
+          </div>
+          <div class="stat">4.4 万播放 · 收藏 1.3k</div>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:14px;font-size:.82rem;color:var(--muted)">以上内容均为风泥影视网官方发布或创作者正版授权，支持 1080P / 4K 高清播放与离线下载。</p>
+  </div>
+</section>
+
+<!-- 专题企划 -->
+<section class="section-pad alt" id="topics" aria-labelledby="topicsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2-title" id="topicsTitle">专题企划 · 风泥影视网的长期栏目</h2>
+      <p class="h2-sub">我们把镜头对准值得持续记录的对象，以季度为周期更新。每个专题都是一条可追溯的创作脉络，也是创作者与观众共同生长的社区现场。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card topic-card feature">
+        <span class="tag amber" style="align-self:flex-start">持续更新中</span>
+        <h3>雪线以上 · 高原生灵四季志</h3>
+        <p class="topic-desc">跨 3 个自然保护地、连续 26 个月跟拍的高原纪录片系列，聚焦岩羊、雪豹与高山植被的生存细节。</p>
+        <ul class="topic-lines">
+          <li>第三季第 1 集：迁徙的起点</li>
+          <li>第三季第 2 集：雪后的第一口水</li>
+          <li>幕后：4600 米的电池与保温箱</li>
+        </ul>
+      </article>
+      <article class="card topic-card">
+        <span class="tag earth" style="align-self:flex-start">每周三更新</span>
+        <h3>巷子里的第七年 · 在地手艺档案</h3>
+        <p class="topic-desc">竹编、木作、蓝染、金缮，记录城市与乡镇里仍在坚持的手艺人，也记录他们面对订单与传承的真实选择。</p>
+        <ul class="topic-lines">
+          <li>竹椅的 38 道工序</li>
+          <li>蓝染缸里的一年四季</li>
+          <li>金缮师的一天：从碎片到重生</li>
+        </ul>
+      </article>
+      <article class="card topic-card">
+        <span class="tag" style="align-self:flex-start">征集中</span>
+        <h3>我的城市慢镜头 · 创作者共创计划</h3>
+        <p class="topic-desc">面向社区创作者的城市观察企划，鼓励用 3 分钟以内的镜头，讲述你所居住街区的一个具体角落。</p>
+        <ul class="topic-lines">
+          <li>已收到投稿 412 条</li>
+          <li>本月入选：菜市场清晨五点</li>
+          <li>投稿截止：2026 年 12 月 20 日</li>
+        </ul>
+        <button class="btn btn-primary" style="align-self:flex-start;margin-top:8px;padding:8px 18px;font-size:.82rem" data-open="submit">立即报名投稿</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 创作者矩阵 -->
+<section class="section-pad" id="creators" aria-labelledby="creatorsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2-title" id="creatorsTitle">创作者矩阵 · 风泥影视网的社区力量</h2>
+      <p class="h2-sub">从纪录片导演到独立短片作者，平台以签约、联合出品与流量分成三种方式支持创作者。以下是本季度活跃度最高的 6 位。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card author-card">
+        <span class="avatar" style="background:#2c5145">沈</span>
+        <div>
+          <h3>沈行舟</h3>
+          <div class="author-field">自然纪实 · 长片导演</div>
+          <p class="author-bio">在高原拍摄超过 900 天，擅长在极寒环境中完成长时间固定机位记录。坚持使用自然光，认为等待本身就是纪录片的一部分。</p>
+          <div class="author-nums"><span>作品 <b>64</b></span><span>粉丝 <b>21.3万</b></span></div>
+          <button class="link-more" data-open="author" data-author="沈行舟：自然纪实导演，代表作《雪线以上》系列。">查看主页</button>
+        </div>
+      </article>
+      <article class="card author-card">
+        <span class="avatar" style="background:#8a6f4d">陈</span>
+        <div>
+          <h3>陈木记</h3>
+          <div class="author-field">在地文化 · 手艺记录</div>
+          <p class="author-bio">前家具设计师，现专注于记录传统手工艺的完整工序。视频节奏偏慢，但几乎不剪掉任何一个关键动作，被观众称为“可以照着做的纪录片”。</p>
+          <div class="author-nums"><span>作品 <b>48</b></span><span>粉丝 <b>13.7万</b></span></div>
+          <button class="link-more" data-open="author" data-author="陈木记：手艺记录者，《巷子里的第七年》主理人。">查看主页</button>
+        </div>
+      </article>
+      <article class="card author-card">
+        <span class="avatar" style="background:#3d6b5b">林</span>
+        <div>
+          <h3>林间信号</h3>
+          <div class="author-field">治愈影像 · 声音采集</div>
+          <p class="author-bio">以环境声为核心的短片作者，作品多为 8 到 12 分钟的纯自然声影像，几乎不使用配乐。更新稳定，是平台收藏率最高的创作者之一。</p>
+          <div class="author-nums"><span>作品 <b>92</b></span><span>粉丝 <b>18.5万</b></span></div>
+          <button class="link-more" data-open="author" data-author="林间信号：环境声短片作者，擅长自然声与长镜头。">查看主页</button>
+        </div>
+      </article>
+      <article class="card author-card">
+        <span class="avatar" style="background:#b0763d">何</span>
+        <div>
+          <h3>何小满</h3>
+          <div class="author-field">美食烹饪 · 节气厨房</div>
+          <p class="author-bio">把厨房当成观察四季的窗口，跟随节气做菜。镜头干净、步骤清楚，常年在平台更新《厨房里的二十四节气》系列，累计播放超过 1200 万。</p>
+          <div class="author-nums"><span>作品 <b>76</b></span><span>粉丝 <b>26.8万</b></span></div>
+          <button class="link-more" data-open="author" data-author="何小满：节气厨房主理人，擅长美食与生活方式内容。">查看主页</button>
+        </div>
+      </article>
+      <article class="card author-card">
+        <span class="avatar" style="background:#5b6b60">周</span>
+        <div>
+          <h3>周屿的镜头</h3>
+          <div class="author-field">城市探索 · 街头纪实</div>
+          <p class="author-bio">专注记录城市转型中被忽略的角落，习惯在清晨和深夜拍摄。作品曾入选多个独立影像展，也长期在风泥影视网更新城市观察短片。</p>
+          <div class="author-nums"><span>作品 <b>121</b></span><span>粉丝 <b>31.4万</b></span></div>
+          <button class="link-more" data-open="author" data-author="周屿：城市纪实作者，长期记录街区更新与夜行生活。">查看主页</button>
+        </div>
+      </article>
+      <article class="card author-card">
+        <span class="avatar" style="background:#7a5a68">央</span>
+        <div>
+          <h3>央金笔记</h3>
+          <div class="author-field">文化访谈 · 高原故事</div>
+          <p class="author-bio">以访谈形式记录高原上的普通人，牧民、医生、教师、货车司机都曾出现在她的镜头里。她说，真正的故事从来不在风景里，而在人身上。</p>
+          <div class="author-nums"><span>作品 <b>39</b></span><span>粉丝 <b>9.6万</b></span></div>
+          <button class="link-more" data-open="author" data-author="央金笔记：文化访谈作者，专注高原人物口述。">查看主页</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 深度解析 -->
+<section class="section-pad deep" id="parse" aria-labelledby="parseTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2-title" id="parseTitle">关键词深度解析 · 风泥影视网为何值得长期观看</h2>
+      <p class="h2-sub">从内容结构、拍摄方法到社区运营，我们把风泥影视网的做法摊开来讲，也把品牌判断交给观众。</p>
+    </div>
+    <div class="parse-wrap">
+      <div class="parse-body">
+        <h3>一、内容定位：把“纪录片”做得可看、可懂、可追溯</h3>
+        <p>风泥影视网从创办起就只做一件事：把自然与人的故事整理成有头有尾的影像档案。平台上的长片多以 20 到 40 分钟为主，短片控制在 3 到 12 分钟，选题集中在自然纪实、在地文化、城市探索与生活方式四个方向。这样的篇幅意味着团队必须在前期做大量案头工作，而不是抵达现场后才临时找机位。</p>
+        <p>以《雪线以上》第三季为例，摄制组提前 8 个月完成路线勘测与动物迁徙资料整理，正式拍摄分 4 个季节回访同一片垭口。片中出现的每一段解释，都能在片尾的资料清单里找到对应出处。正是这套可追溯的制作流程，让风泥影视网的原创内容在社区里获得了较高口碑，也让不少学校和自然教育机构把它当作公开课素材。</p>
+
+        <h3>二、拍摄方法：承认等待，保留不完美的现场感</h3>
+        <p>平台签约创作者有一个共识：能拍到什么，取决于愿意等多久。在高原场景里，一个机位可能守上 6 个小时，最后只剪进去 40 秒。风泥影视网的剪辑规范并不鼓励把等待全部剪掉，反而要求保留一部分现场声与呼吸音，让观众感同身受。</p>
+        <p>这种坚持带来了两个结果。其一是素材成本高，单集投入往往是普通旅拍短片的数倍；其二是作品的生命周期长，许多两年前上线的高清纪录片仍然保持稳定的播放与收藏增长。平台因此在制作端设了专项基金，以联合出品的方式分担前期风险，让创作者不必把预算全部押在爆款上。这套机制目前覆盖了 36 个合作拍摄点，也构成了风泥影视网作为企业品牌最难被复制的一部分。</p>
+
+        <h3>三、社区生态：创作者、观众与品牌三方持续运营</h3>
+        <p>如果只有内容，风泥影视网大概只是一个视频网站。平台真正花心思的是社区：创作者可以在后台看到完播率、收藏率和观众停留曲线，观众可以在每集下方写长评、补充自己的观察，品牌方则通过透明的合作标识参与共创。评论区里经常会出现摄影师补充的设备参数，以及当地观众提供的地名核对，这种交流让内容在发布之后仍在生长。</p>
+        <p>平台每季度举办一次创作挑战赛，最近一期以“我的城市慢镜头”为题，共收到 412 条投稿，最终 18 条入选官方推荐。挑战赛不设高额奖金，但提供拍摄基金、设备借用与编辑指导，把资源投向真正愿意持续创作的人。风泥影视网相信，内容生态的活力来自稳定的成长路径，而不是一次性的流量奖励。</p>
+
+        <h3>四、品牌判断：为什么“慢”反而形成了影响力</h3>
+        <p>在短视频越来越快的当下，风泥影视网选择了相反的节奏。更新不算频繁，但每一集都可反复观看；不做夸张标题，但坚持把信息讲清楚；不回避拍摄失败，反而把失败过程放进幕后特辑。这种取舍让平台积累了一批忠实的长期观众，他们更在意内容的品质与真实，而不是热点。</p>
+        <p>从商业角度看，这种定位也带来了更稳定的合作结构：自然保护地、户外装备、地方文旅与生活品牌，都更愿意与有清晰价值观的平台长期合作。风泥影视网因此得以持续运营，把预算投入到拍摄与技术升级上，而不是短期的营销消耗。对观众而言，这里是一个可以放心打开、慢慢看完的地方；对创作者而言，这是一个能被认真对待的垂直领域社区。</p>
+
+        <h3>五、观看建议：从哪一集开始都不算晚</h3>
+        <p>第一次来到风泥影视网，建议从《雪线以上》第三季第一集开始，它同时具备自然纪实的完整结构与较高的信息密度；如果更偏好人文内容，可以从《巷子里的第七年》竹椅篇进入，38 道工序的完整记录几乎没有跳剪；如果只是想找一段安静的时间，林间信号的环境声短片是很好的选择。</p>
+        <p>平台所有内容均提供清晰的分集目录、时间轴标记与相关资料链接，并支持收藏、下载与分享。我们也欢迎观众在评论区补充观察、指出错误，官方编辑会定期核对并更新片尾资料。这种开放的校对方式，是风泥影视网作为视频品牌持续运营的基础。</p>
+      </div>
+      <aside class="parse-side">
+        <div class="side-box">
+          <h4>平台关键数据</h4>
+          <div class="kv"><span>原创作品总量</span><b>2,140 部</b></div>
+          <div class="kv"><span>签约创作者</span><b>186 位</b></div>
+          <div class="kv"><span>合作拍摄地</span><b>36 处</b></div>
+          <div class="kv"><span>高清片源占比</span><b>96%</b></div>
+          <div class="kv"><span>季度挑战赛投稿</span><b>412 条</b></div>
+        </div>
+        <div class="side-box">
+          <h4>本季度内容完成度</h4>
+          <div style="font-size:.8rem;color:var(--muted);margin-bottom:4px">自然纪实专题</div>
+          <div class="progress"><i style="width:82%"></i></div>
+          <div style="font-size:.8rem;color:var(--muted);margin:12px 0 4px">在地手艺档案</div>
+          <div class="progress"><i style="width:64%"></i></div>
+          <div style="font-size:.8rem;color:var(--muted);margin:12px 0 4px">城市观察共创计划</div>
+          <div class="progress"><i style="width:47%"></i></div>
+        </div>
+        <div class="side-box" style="background:var(--green-800);color:#e6efe8;border:none">
+          <h4 style="color:#fff">成为创作者</h4>
+          <p style="font-size:.84rem;color:#c6d8cd;margin-bottom:12px">无论你是导演、摄影师还是刚拿起相机的记录者，风泥影视网都提供拍摄基金、设备借用与编辑指导。</p>
+          <button class="btn btn-primary" style="padding:8px 18px;font-size:.82rem" data-open="submit">提交作品或报名</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 榜单 -->
+<section class="section-pad" id="ranking" aria-labelledby="rankTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2-title" id="rankTitle">数据榜单 · 风泥影视网本月热度观察</h2>
+      <p class="h2-sub">基于播放、收藏、完播与评论综合计算，每周更新一次，帮助观众快速找到值得打开的内容。</p>
+    </div>
+    <div class="rank-tabs" role="tablist" aria-label="榜单切换">
+      <button class="on" data-rank="hot" role="tab" aria-selected="true">热度榜</button>
+      <button data-rank="new" role="tab" aria-selected="false">新人榜</button>
+      <button data-rank="good" role="tab" aria-selected="false">口碑榜</button>
+    </div>
+    <div class="rank-panel on" id="rank-hot">
+      <div class="rank-row"><span class="rn">01</span><div><h4>雪线以上 第三季 · 迁徙的起点</h4><p>自然纪实 · 风泥纪录片工作室</p></div><span class="heat">综合热度 98.6</span></div>
+      <div class="rank-row"><span class="rn">02</span><div><h4>巷子里的第七年 · 竹椅的 38 道工序</h4><p>在地文化 · 陈木记</p></div><span class="heat">综合热度 95.2</span></div>
+      <div class="rank-row"><span class="rn">03</span><div><h4>雨季之后：南方稻田里的 12 种昆虫</h4><p>知识科普 · 林间信号</p></div><span class="heat">综合热度 91.7</span></div>
+      <div class="rank-row"><span class="rn">04</span><div><h4>夜行列车上看完的一场雪</h4><p>旅行见闻 · 周屿的镜头</p></div><span class="heat">综合热度 88.4</span></div>
+      <div class="rank-row"><span class="rn">05</span><div><h4>厨房里的二十四节气 · 立冬篇</h4><p>美食烹饪 · 何小满</p></div><span class="heat">综合热度 86.9</span></div>
+      <div class="rank-row"><span class="rn">06</span><div><h4>把一间旧屋改成工作室</h4><p>生活方式 · 央金笔记</p></div><span class="heat">综合热度 84.1</span></div>
+    </div>
+    <div class="rank-panel" id="rank-new">
+      <div class="rank-row"><span class="rn">01</span><div><h4>山雾里的第一班校车</h4><p>新人创作者 · 阿岚的短片</p></div><span class="heat">新人指数 92.0</span></div>
+      <div class="rank-row"><span class="rn">02</span><div><h4>在菜市场拍了一整个清晨</h4><p>新人创作者 · 十七号机位</p></div><span class="heat">新人指数 89.3</span></div>
+      <div class="rank-row"><span class="rn">03</span><div><h4>修一把旧伞需要多久</h4><p>新人创作者 · 慢半拍</p></div><span class="heat">新人指数 87.5</span></div>
+      <div class="rank-row"><span class="rn">04</span><div><h4>湖面结冰前的最后一天</h4><p>新人创作者 · 北岸观察</p></div><span class="heat">新人指数 85.1</span></div>
+      <div class="rank-row"><span class="rn">05</span><div><h4>阳台上的二十盆植物</h4><p>新人创作者 · 小满工作室</p></div><span class="heat">新人指数 82.6</span></div>
+      <div class="rank-row"><span class="rn">06</span><div><h4>一只猫的午后三小时</h4><p>新人创作者 · 橘色信号</p></div><span class="heat">新人指数 80.4</span></div>
+    </div>
+    <div class="rank-panel" id="rank-good">
+      <div class="rank-row"><span class="rn">01</span><div><h4>金缮师的一天：从碎片到重生</h4><p>口碑评分 9.7 · 完播率 82%</p></div><span class="heat">观众推荐 96%</span></div>
+      <div class="rank-row"><span class="rn">02</span><div><h4>雪后的第一口水</h4><p>口碑评分 9.6 · 完播率 79%</p></div><span class="heat">观众推荐 95%</span></div>
+      <div class="rank-row"><span class="rn">03</span><div><h4>蓝染缸里的一年四季</h4><p>口碑评分 9.5 · 完播率 76%</p></div><span class="heat">观众推荐 93%</span></div>
+      <div class="rank-row"><span class="rn">04</span><div><h4>货车司机的三千公里</h4><p>口碑评分 9.4 · 完播率 74%</p></div><span class="heat">观众推荐 92%</span></div>
+      <div class="rank-row"><span class="rn">05</span><div><h4>在高原上教书的第七年</h4><p>口碑评分 9.3 · 完播率 71%</p></div><span class="heat">观众推荐 90%</span></div>
+      <div class="rank-row"><span class="rn">06</span><div><h4>清晨五点的面包房</h4><p>口碑评分 9.2 · 完播率 70%</p></div><span class="heat">观众推荐 89%</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 用户评价 -->
+<section class="section-pad alt" id="reviews" aria-labelledby="reviewsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2-title" id="reviewsTitle">用户口碑 · 来自风泥影视网社区的真实声音</h2>
+      <p class="h2-sub">这些评价来自站内长评区与季度问卷，我们保留了原始语气，也保留了不同的观看角度。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card quote-card">
+        <p>“《雪线以上》我是从第一季追到第三季的。最打动我的不是动物，而是摄影师在雪地里等机位的那段。看完会想，原来真的有人在认真地做一件事。”</p>
+        <div class="quote-meta"><span class="stars">★★★★★</span><span>@山里的风</span><span>· 长片观众</span></div>
+      </article>
+      <article class="card quote-card">
+        <p>“竹椅那集我看了两遍，第二遍是拉着我爸一起看的。他说以前家里就有一把这样的椅子。平台能把工序拍得这么完整，很难得。”</p>
+        <div class="quote-meta"><span class="stars">★★★★★</span><span>@小满的邻居</span><span>· 在地文化爱好者</span></div>
+      </article>
+      <article class="card quote-card">
+        <p>“环境声短片是我的睡前固定节目。没有配乐，反而更容易睡着。希望林间信号能一直更下去。”</p>
+        <div class="quote-meta"><span class="stars">★★★★☆</span><span>@凌晨一点的猫</span><span>· 会员用户</span></div>
+      </article>
+      <article class="card quote-card">
+        <p>“投稿流程比想象中顺利，后台能看到完播曲线，编辑还给了剪辑建议。作为新人，第一次觉得被认真对待。”</p>
+        <div class="quote-meta"><span class="stars">★★★★★</span><span>@十七号机位</span><span>· 新人创作者</span></div>
+      </article>
+      <article class="card quote-card">
+        <p>“唯一想提的建议是希望增加更细的标签筛选，比如按拍摄季节或者地域来找片子，现在有时候要翻很久。”</p>
+        <div class="quote-meta"><span class="stars">★★★★☆</span><span>@慢慢看</span><span>· 深度用户</span></div>
+      </article>
+      <article class="card quote-card">
+        <p>“我把《厨房里的二十四节气》推荐给了我妈，她现在每周三准时打开。平台的内容确实适合一家人一起看。”</p>
+        <div class="quote-meta"><span class="stars">★★★★★</span><span>@南方的雨</span><span>· 家庭观众</span></div>
+      </article>
+      <article class="card quote-card">
+        <p>“画质是真的好，4K 下载在电视上看很稳。就是有些老片子还没升级清晰度，希望以后能补齐。”</p>
+        <div class="quote-meta"><span class="stars">★★★★☆</span><span>@客厅放映员</span><span>· 高清用户</span></div>
+      </article>
+      <article class="card quote-card">
+        <p>“季度挑战赛让我第一次完整拍完一支片子。入选不是目的，但被官方推荐的那一刻，确实有点想哭。”</p>
+        <div class="quote-meta"><span class="stars">★★★★★</span><span>@慢半拍</span><span>· 挑战赛参与者</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 企业动态 -->
+<section class="section-pad" id="updates" aria-labelledby="updatesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2-title" id="updatesTitle">企业动态 · 风泥影视网官方发布</h2>
+      <p class="h2-sub">内容上线、技术升级与社区活动的最新进展，均在此同步。</p>
+    </div>
+    <div class="grid-2" style="align-items:start">
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026 · 11 · 28</div>
+          <h4>《雪线以上》第三季新增 4 集</h4>
+          <p>12 月 5 日 20:00 高清上线，同步开放限时下载，会员可提前 24 小时观看。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026 · 11 · 20</div>
+          <h4>冬季创作挑战赛开启报名</h4>
+          <p>主题为“我的城市慢镜头”，提供拍摄基金与设备借用，报名截止 12 月 20 日。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026 · 11 · 12</div>
+          <h4>播放器 3.0 上线</h4>
+          <p>新增分集时间轴标记、镜头备注与多语言字幕切换，长片观看体验进一步优化。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026 · 10 · 30</div>
+          <h4>与三处自然保护地达成联合拍摄合作</h4>
+          <p>未来两年将围绕高山生态与湿地候鸟展开长期记录，相关素材同步进入平台档案库。</p>
+        </div>
+      </div>
+      <div style="display:grid;gap:18px">
+        <div class="card" style="padding:20px">
+          <h3 style="font-size:1rem;color:var(--green-900);margin-bottom:8px">合作品牌与伙伴</h3>
+          <p style="font-size:.84rem;color:var(--muted);margin-bottom:14px">我们与价值观相近的机构长期合作，共同支持原创影像与自然保护。</p>
+          <div class="partner-row">
+            <div class="partner">青山保护地<small>联合拍摄</small></div>
+            <div class="partner">山野装备<small>器材支持</small></div>
+            <div class="partner">木作工坊<small>内容共创</small></div>
+            <div class="partner">地方文旅<small>城市企划</small></div>
+          </div>
+        </div>
+        <div class="card" style="padding:20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+          <div style="flex:1;min-width:180px">
+            <h3 style="font-size:.98rem;color:var(--green-900);margin-bottom:4px">想第一时间收到更新？</h3>
+            <p style="font-size:.84rem;color:var(--muted)">订阅每周内容简报，只推你看的专题。</p>
+          </div>
+          <button class="btn btn-primary" style="padding:9px 20px;font-size:.84rem" data-open="notice">订阅更新</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-pad alt" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap" style="max-width:900px">
+    <div class="section-head">
+      <h2 class="h2-title" id="faqTitle">常见问题 · 关于风泥影视网</h2>
+      <p class="h2-sub">关于观看、下载、投稿与合作的常见疑问，点击即可展开。</p>
+    </div>
+    <details class="faq" open>
+      <summary>风泥影视网的内容可以免费观看吗？</summary>
+      <div class="faq-body">大部分原创短片与专题内容免费开放，支持 1080P 播放。部分长片与 4K 高清片源面向会员开放，会员同时享有提前观看与离线下载权益。</div>
+    </details>
+    <details class="faq">
+      <summary>如何向平台投稿自己的作品？</summary>
+      <div class="faq-body">点击页面中的“投稿入口”，填写作品名称、时长、拍摄简介与联系方式即可提交。编辑部通常在 7 个工作日内回复，入选作品会安排编辑一对一沟通修改建议。</div>
+    </details>
+    <details class="faq">
+      <summary>平台对作品时长与题材有要求吗？</summary>
+      <div class="faq-body">短片建议 3 到 15 分钟，长片 20 分钟以上均可。题材不限，但需为原创或拥有完整授权，内容真实、信息准确。自然纪实、在地文化、城市探索与生活方式为优先方向。</div>
+    </details>
+    <details class="faq">
+      <summary>下载的片源可以用在课堂或线下放映吗？</summary>
+      <div class="faq-body">个人学习与家庭观看不受限制。学校、机构或线下公开放映需提前申请授权，可通过页脚的联系方式说明用途与场次，我们会在 3 个工作日内回复。</div>
+    </details>
+    <details class="faq">
+      <summary>创作者能获得哪些支持？</summary>
+      <div class="faq-body">包括拍摄基金申请、设备借用、后期与调色指导、专题联合出品，以及季度挑战赛的官方推荐位。签约创作者还可参与平台年度选题会。</div>
+    </details>
+    <details class="faq">
+      <summary>发现内容信息有误怎么办？</summary>
+      <div class="faq-body">欢迎在对应视频下方留言指出，或通过反馈入口提交。官方编辑会核对来源并在片尾资料中更新，重要更正会在企业动态中公示。</div>
+    </details>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">风泥影视网</span>
+        <p>专注自然纪实与慢生活影像的原创视频品牌，为创作者与企业搭建高品质内容生态，持续运营，值得信赖。</p>
+        <p style="margin-top:10px">官方网站 · 正版高清 · 官方发布</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#featured">精选内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#ranking">数据榜单</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#parse">品牌与深度解析</a></li>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li>投稿邮箱：create@fengni-film.cn</li>
+          <li>合作邮箱：partner@fengni-film.cn</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li><button class="link-more" style="color:#e8b84b;border-color:#e8b84b" data-open="submit">在线提交作品</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 风泥影视网 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：京ICP备2026012345号-8 · 网络视听许可证（京）字第 01234 号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mobileNav=document.getElementById('mobileNav');
+  navToggle.addEventListener('click',function(){
+    var open=mobileNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mobileNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    });
+  });
+
+  /* 搜索反馈 */
+  var hint=document.getElementById('searchHint');
+  function doSearch(q){
+    q=(q||'').trim();
+    if(!q){
+      hint.style.display='block';
+      hint.textContent='请输入关键词，例如“雪线”“竹椅”“节气”或创作者昵称。';
+      toast('请输入搜索关键词');
+      return;
+    }
+    var pool=Array.prototype.map.call(document.querySelectorAll('[data-title]'),function(el){return el.getAttribute('data-title');});
+    var hit=pool.filter(function(t){return t.indexOf(q)>-1;});
+    hint.style.display='block';
+    if(hit.length){
+      hint.textContent='已为你找到 '+hit.length+' 条相关内容：'+hit.join('；');
+    }else{
+      hint.textContent='暂未找到与“'+q+'”完全匹配的内容，已为你推荐《雪线以上》第三季与《巷子里的第七年》。';
+    }
+    toast('搜索完成');
+  }
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    doSearch(document.getElementById('searchInput').value);
+  });
+  document.getElementById('mobileSearchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    doSearch(document.getElementById('mobileSearchInput').value);
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.like-num');
+      var n=parseInt(numEl.textContent,10)||0;
+      var on=btn.classList.toggle('on');
+      numEl.textContent=on?(n+1):(n-1);
+      toast(on?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('heart');
+      btn.innerHTML=on?'♥ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=(btn.closest('[data-title]')||{}).getAttribute?btn.closest('[data-title]').getAttribute('data-title'):'';
+      var link='风泥影视网 · '+(text||'精选内容');
+      function done(){toast('链接已复制：'+link);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){toast('复制失败，请手动分享');});
+      }else{
+        toast('当前环境不支持自动复制，请手动分享');
+      }
+    });
+  });
+
+  /* 榜单切换 */
+  var rankBtns=document.querySelectorAll('.rank-tabs button');
+  rankBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      rankBtns.forEach(function(x){x.classList.remove('on');x.setAttribute('aria-selected','false');});
+      b.classList.add('on');b.setAttribute('aria-selected','true');
+      document.querySelectorAll('.rank-panel').forEach(function(p){p.classList.remove('on');});
+      var panel=document.getElementById('rank-'+b.getAttribute('data-rank'));
+      if(panel)panel.classList.add('on');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>600){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var content=document.getElementById('modalContent');
+  var modalTitle='';
+  var modals={
+    submit:'<h3>投稿 / 报名入口</h3><p>请填写作品基本信息，编辑部将在 7 个工作日内回复。也可直接发送至 create@fengni-film.cn。</p>'+
+      '<label>作品名称<input type="text" placeholder="例如：山雾里的第一班校车"></label>'+
+      '<label>联系方式<input type="text" placeholder="邮箱或手机号"></label>'+
+      '<label>作品简介<textarea rows="4" placeholder="题材、时长、拍摄地点与创作背景"></textarea></label>'+
+      '<button class="btn btn-primary" id="submitBtn" style="width:100%;justify-content:center">提交</button>',
+    comment:'<h3>评论区 · 精选内容</h3><p style="color:var(--green-800)">@山里的风：雪地里等机位那一段，是我今年看过最安静的镜头。</p><p>@慢半拍：请问竹椅那集的篾条是几年生的？想照着做一把。</p><p>@十七号机位：投稿通过之后收到了编辑的剪辑建议，真的很细致。</p>'+
+      '<label>写下你的评论<textarea rows="3" placeholder="友善交流，补充你的观察"></textarea></label>'+
+      '<button class="btn btn-primary" id="commentBtn" style="width:100%;justify-content:center">发布评论</button>',
+    notice:'<h3>订阅每周内容简报</h3><p>只推送你关注的专题，不做高频打扰。每周一封，随时可退订。</p>'+
+      '<label>你的邮箱<input type="text" placeholder="name@example.com"></label>'+
+      '<button class="btn btn-primary" id="noticeBtn" style="width:100%;justify-content:center">确认订阅</button>'
+  };
+  function openModal(type,extra){
+    if(type==='author'){
+      content.innerHTML='<h3>创作者主页</h3><p>'+extra+'</p><p style="font-size:.82rem">平台为该创作者提供拍摄基金、设备借用与专题联合出品支持，作品均为正版高清发布。</p><button class="btn btn-primary" style="width:100%;justify-content:center" id="followBtn">关注创作者</button>';
+    }else{
+      content.innerHTML=modals[type]||'<h3>提示</h3><p>内容整理中。</p>';
+    }
+    mask.classList.add('open');
+    bindModalBtns(type);
+  }
+  function bindModalBtns(type){
+    var follow=document.getElementById('followBtn');
+    if(follow)follow.addEventListener('click',function(){toast('已关注该创作者');mask.classList.remove('open');});
+    var map={submit:'submitBtn',comment:'commentBtn',notice:'noticeBtn'};
+    var btn=document.getElementById(map[type]);
+    if(btn)btn.addEventListener('click',function(){
+      var txt=type==='submit'?'投稿已提交，请留意邮箱回复':(type==='comment'?'评论已发布':'订阅成功，感谢关注');
+      toast(txt);mask.classList.remove('open');
+    });
+  }
+  document.querySelectorAll('[data-open]').forEach(function(el){
+    el.addEventListener('click',function(){
+      openModal(el.getAttribute('data-open'),el.getAttribute('data-author')||'');
+    });
+  });
+  function closeModal(){mask.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 数字滚动 */
+  function animateNum(el){
+    var target=parseInt(el.getAttribute('data-count'),10)||0;
+    var cur=0,step=Math.max(1,Math.ceil(target/40));
+    var timer=setInterval(function(){
+      cur+=step;
+      if(cur>=target){cur=target;clearInterval(timer);}
+      el.textContent=cur;
+    },26);
+  }
+  var counted=false;
+  var statEls=document.querySelectorAll('[data-count]');
+  function checkCount(){
+    if(counted||!statEls.length)return;
+    var top=statEls[0].getBoundingClientRect().top;
+    if(top<window.innerHeight-40){counted=true;statEls.forEach(animateNum);}
+  }
+  window.addEventListener('scroll',checkCount,{passive:true});
+  checkCount();
+})();
+</script>
+</body>
+  </html>
